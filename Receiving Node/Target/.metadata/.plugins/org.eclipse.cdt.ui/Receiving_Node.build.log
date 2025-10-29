@@ -1,0 +1,10 @@
+23:07:14 **** Incremental Build of configuration Debug for project Receiving_Node ****
+make -j12 all 
+arm-none-eabi-size  Receiving_Node.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21716	    308	   2188	  24212	   5e94	Receiving_Node.elf
+Finished building: default.size.stdout
+ 
+
+23:07:14 Build Finished. 0 errors, 0 warnings. (took 386ms)
+

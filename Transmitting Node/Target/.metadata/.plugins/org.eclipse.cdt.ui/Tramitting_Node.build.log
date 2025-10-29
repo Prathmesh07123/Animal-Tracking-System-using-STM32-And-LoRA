@@ -1,0 +1,10 @@
+13:36:04 **** Incremental Build of configuration Debug for project Tramitting_Node ****
+make -j12 all 
+arm-none-eabi-size  Tramitting_Node.elf 
+   text	   data	    bss	    dec	    hex	filename
+  40944	    468	   2340	  43752	   aae8	Tramitting_Node.elf
+Finished building: default.size.stdout
+ 
+
+13:36:04 Build Finished. 0 errors, 0 warnings. (took 722ms)
+
